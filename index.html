@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Persistent Preferences</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-theme="light" data-list-style="expanded">
+  <main class="page-wrapper">
+    <div class="content-grid">
+      <section class="list-panel">
+        <h1>List</h1>
+        <ul id="color-list" class="color-list"></ul>
+      </section>
+
+      <aside class="preferences-panel">
+        <h2>Preferences</h2>
+
+        <div class="form-group">
+          <label for="theme-select">Theme:</label>
+          <select id="theme-select" name="theme">
+            <option value="light">light</option>
+            <option value="dark">dark</option>
+            <option value="ocean">ocean</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="list-style-select">List Style:</label>
+          <select id="list-style-select" name="list-style">
+            <option value="expanded">expanded</option>
+            <option value="compact">compact</option>
+            <option value="boxed">boxed</option>
+          </select>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
